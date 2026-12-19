@@ -4,7 +4,17 @@ import { container, Eyebrow } from "@/components/ui";
 import { site } from "@/lib/site";
 import { visibleTips } from "@/lib/tips";
 
-const columns = [
+type FooterLink = {
+  href: string;
+  label: string;
+  external?: boolean;
+};
+
+const columns: {
+  heading: string;
+  className: string;
+  links: FooterLink[];
+}[] = [
   {
     heading: "Learn",
     className: "md:col-span-2 md:col-start-6",
@@ -23,6 +33,8 @@ const columns = [
       { href: "/apps", label: "Apps" },
       { href: "/about", label: "About me" },
       { href: "/#newsletter", label: "Email updates" },
+      { href: site.youtube, label: "YouTube", external: true },
+      { href: site.x, label: "X (@LifewithAIUK)", external: true },
     ],
   },
   {
@@ -56,15 +68,27 @@ export function SiteFooter() {
               <Eyebrow tone="inherit" className="mb-1 text-[0.8125rem] text-on-navy-muted">
                 {column.heading}
               </Eyebrow>
-              {column.links.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="py-0.5 text-[1.0625rem] text-on-navy no-underline hover:underline hover:underline-offset-4 lg:text-lg"
-                >
-                  {link.label}
-                </Link>
-              ))}
+              {column.links.map((link) =>
+                link.external ? (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-0.5 text-[1.0625rem] text-on-navy no-underline hover:underline hover:underline-offset-4 lg:text-lg"
+                  >
+                    {link.label}
+                  </a>
+                ) : (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="py-0.5 text-[1.0625rem] text-on-navy no-underline hover:underline hover:underline-offset-4 lg:text-lg"
+                  >
+                    {link.label}
+                  </Link>
+                ),
+              )}
             </nav>
           ))}
         </div>
