@@ -1,0 +1,118 @@
+export type ToolEntry = {
+  name: string;
+  category: "3D & Creative Assets" | "Audio, Voice & Video" | "Everyday AI & Building Without Code";
+  href: string;
+  bestFor: string;
+  watchOutFor: string;
+  verdict: string;
+  /** Flip to "affiliate" only after joining the official programme and swapping in the tracking URL. */
+  linkType: "direct" | "affiliate";
+};
+
+export const toolCategories = [
+  "3D & Creative Assets",
+  "Audio, Voice & Video",
+  "Everyday AI & Building Without Code",
+] as const;
+
+export const tools: ToolEntry[] = [
+  {
+    name: "Tripo3D",
+    category: "3D & Creative Assets",
+    href: "https://www.tripo3d.ai",
+    bestFor: "Turning a rough image or idea into a textured 3D game prop fast.",
+    watchOutFor: "Always check exports in Blender — Solid view hides textures and STL files strip them completely.",
+    verdict: "One of the quickest ways for a non-artist to block out props and hero objects without starting from a blank cube.",
+    linkType: "direct",
+  },
+  {
+    name: "Meshy",
+    category: "3D & Creative Assets",
+    href: "https://www.meshy.ai",
+    bestFor: "Fast textured 3D variations when comparing silhouettes side by side.",
+    watchOutFor: "Clean up pivots and scale before dropping models into a real game engine scene.",
+    verdict: "Handy companion to Tripo3D — worth testing the same prompt in both to see which mesh reads cleanest.",
+    linkType: "direct",
+  },
+  {
+    name: "Blender",
+    category: "3D & Creative Assets",
+    href: "https://www.blender.org",
+    bestFor: "Checking, scaling, fixing materials, and exporting clean GLB files.",
+    watchOutFor: "The interface looks intimidating at first — stick to one workflow (import, preview, export) and ignore the rest.",
+    verdict: "Free, rock-solid, and essential once you start moving AI-generated 3D assets into Godot or the web.",
+    linkType: "direct",
+  },
+  {
+    name: "Godot",
+    category: "3D & Creative Assets",
+    href: "https://godotengine.org",
+    bestFor: "Building 2D and 3D games without heavy editor overhead or royalty traps.",
+    watchOutFor: "Keep lighting and scene complexity modest early so your scenes run smoothly and never flicker.",
+    verdict: "My favourite free engine for turning ideas into playable slices fast.",
+    linkType: "direct",
+  },
+  {
+    name: "ElevenLabs",
+    category: "Audio, Voice & Video",
+    href: "https://elevenlabs.io",
+    bestFor: "Natural-sounding voiceover and audio effects when you do not want to record a mic.",
+    watchOutFor: "Keep an eye on monthly character usage so long drafts do not burn credits unexpectedly.",
+    verdict: "Still the cleanest voice quality for quick prototypes, narration tests, and game sound experiments.",
+    linkType: "direct",
+  },
+  {
+    name: "Suno",
+    category: "Audio, Voice & Video",
+    href: "https://suno.com",
+    bestFor: "Testing song moods, background music ideas, and quick audio sketches in minutes.",
+    watchOutFor: "Check commercial licensing terms on the exact plan you are on before publishing monetised work.",
+    verdict: "Astonishingly fast for non-musicians who want to go from a feeling to a listenable track.",
+    linkType: "direct",
+  },
+  {
+    name: "DistroKid",
+    category: "Audio, Voice & Video",
+    href: "https://distrokid.com",
+    bestFor: "Getting finished music onto Spotify, Apple Music, and major streaming stores quickly.",
+    watchOutFor: "Track your annual renewal date and optional extras so you only pay for features you actually use.",
+    verdict: "Simple, low-friction distributor once you have music ready to release.",
+    linkType: "direct",
+  },
+  {
+    name: "Google Flow",
+    category: "Audio, Voice & Video",
+    href: "https://labs.google/flow",
+    bestFor: "Short cinematic b-roll clips, concept shots, and creative visual tests.",
+    watchOutFor: "Avoid using AI video where exact on-screen UI text needs to stay razor-sharp — record real screen captures for tutorials.",
+    verdict: "Great value inside Google AI Ultra for creative visuals and rapid storyboarding.",
+    linkType: "direct",
+  },
+  {
+    name: "Google Gemini & Antigravity",
+    category: "Everyday AI & Building Without Code",
+    href: "https://gemini.google.com",
+    bestFor: "Everyday planning, plain-English research, and directing agents across real files on your PC.",
+    watchOutFor: "Always keep paid API keys off until you mean to use them — stick to included subscription limits first.",
+    verdict: "My main everyday control room for research, writing, and managing projects without writing code by hand.",
+    linkType: "direct",
+  },
+  {
+    name: "Claude Code",
+    category: "Everyday AI & Building Without Code",
+    href: "https://claude.ai",
+    bestFor: "Thoughtful editing, careful planning, and untangling messy projects step by step.",
+    watchOutFor: "Be specific about what not to change so helpful refactors stay tightly scoped.",
+    verdict: "Strong second opinion and builder — great at explaining trade-offs clearly to non-developers.",
+    linkType: "direct",
+  },
+  {
+    name: "OpenAI Codex",
+    category: "Everyday AI & Building Without Code",
+    href: "https://openai.com",
+    bestFor: "Fast implementation checks, second-opinion reviews, and structured technical tasks.",
+    watchOutFor: "Cross-check big claims against real output — run the file or look at the screen before trusting any summary.",
+    verdict: "Useful teammate alongside Gemini and Claude when comparing approaches on tricky builds.",
+    linkType: "direct",
+  },
+];
