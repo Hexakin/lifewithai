@@ -76,6 +76,13 @@ export default function RootLayout({
       lang="en-GB"
       className={`${atkinson.variable} ${atkinsonMono.variable} ${youngSerif.variable} h-full antialiased`}
     >
+      <head>
+        <meta
+          name="impact-site-verification"
+          {...({ value: "5bbf1697-c8d6-4ae6-8c52-832661c5e576" } as Record<string, string>)}
+          content="5bbf1697-c8d6-4ae6-8c52-832661c5e576"
+        />
+      </head>
       <body className="flex min-h-full flex-col">
         <a
           href="#main"
