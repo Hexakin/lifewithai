@@ -55,11 +55,11 @@ export const tools: ToolEntry[] = [
   {
     name: "ElevenLabs",
     category: "Audio, Voice & Video",
-    href: "https://elevenlabs.io",
+    href: "https://try.elevenlabs.io/aa9xtfukd63p",
     bestFor: "Natural-sounding voiceover and audio effects when you do not want to record a mic.",
     watchOutFor: "Keep an eye on monthly character usage so long drafts do not burn credits unexpectedly.",
     verdict: "Still the cleanest voice quality for quick prototypes, narration tests, and game sound experiments.",
-    linkType: "direct",
+    linkType: "affiliate",
   },
   {
     name: "Suno",
