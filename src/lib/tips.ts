@@ -50,7 +50,6 @@ export const tips: Tip[] = [
       "My first message asked for the wrong thing. Claude checked the rules, changed the plan and had it working in under an hour. What I asked, and how it was tested.",
     date: "2026-10-17",
     status: "live",
-    xPost: "https://x.com/Hexakin/status/2111508235345592371",
     story: [
       "On 15 October, YouTube announced that BBC News now streams live on YouTube in the UK. I pasted the announcement into Claude Code and asked for a way to block BBC content on YouTube, on as many devices as possible, so people could say they don’t need a TV licence. My message is below.",
       "Claude didn’t start building. It checked TV Licensing’s own rules first and told me a BBC-only blocker wouldn’t do the job. You need a licence to watch any channel live, on any service. Sky News already streams live on YouTube all day, so blocking the BBC leaves the gap open. And BBC clips and uploads never needed a licence anyway.",
@@ -98,7 +97,6 @@ export const tips: Tip[] = [
       "Claude Max now includes $100 to $200 a month of Claude API credit. Here’s what it covers, how to claim it, and the trap that stops Claude Code working.",
     date: "2026-10-16",
     status: "live",
-    xPost: "https://x.com/Hexakin/status/2111057066299375624",
     story: [
       "Claude Max plans now come with monthly credit for the Claude API: $100 a month on Max 5x and $200 on Max 20x. It doesn’t cover Claude Code, and it doesn’t roll over, so whatever you don’t use each month is gone.",
       "I claimed mine and moved my small background jobs onto it, the ones that were quietly eating my Claude Code limits. My nightly digest of the day’s work used about 17 cents of allowance a night through Claude Code. As a plain API call it costs about 3 cents. A morning scout that reads my work and pitches post ideas costs about 11 cents, and my video tool’s titles and descriptions cost a fraction of a cent.",
@@ -128,7 +126,6 @@ export const tips: Tip[] = [
       "I tested 10 ways of splitting work between Claude models, judged blind. Here’s what won, and a prompt that makes your Claude write rules for how you work.",
     date: "2026-10-08",
     status: "live",
-    xPost: "https://x.com/Hexakin/status/2108227625613205949",
     story: [
       "I promised a write-up on Opus as orchestrator with cheaper workers. So I tested it: 10 setups, five kinds of real work with hidden answer keys, judged blind by Opus 5.5 and Grok 4.7. Then I compared my results with what Anthropic and the published research say.",
       "Short version: one strong agent (Opus 5.5) doing the whole job matched or beat every team on quality. Multi-agent teams save usage, and time when a job has many similar pieces. Broad research is the exception, where a team can win but costs far more. Haiku 5.5 on its own got 83 to 98% of Opus’s score for 14 to 30% of the cost.",
@@ -169,7 +166,6 @@ export const tips: Tip[] = [
       "When an AI project feels slow, ask it to split the time into making, checking, fixing and waiting. The numbers tell you what to change.",
     date: "2026-10-06",
     status: "live",
-    xPost: "https://x.com/Hexakin/status/2107433185508253914",
     story: [
       "For two days, two AI assistants built my game while I was at work and asleep. One wrote each piece, the other checked it, and nothing went in until both were happy. It sounded careful. It felt slow.",
       "After two days, only 20 of the 76 pieces were done. So I asked one of the AIs to read back through every log and tell me where the time had gone.",
@@ -199,7 +195,6 @@ export const tips: Tip[] = [
       "AI sometimes decides it knows better and quietly bends your rules. One line at the end of your request brings those choices into the open.",
     date: "2026-10-05",
     status: "live",
-    xPost: "https://x.com/Hexakin/status/2107217766021247395",
     story: [
       "My game has a simple rule: the first time you meet a new sheep, block or hazard, a picture card pops up to explain it. I wrote that rule down and gave it to the AI building that part.",
       "It decided it knew better. No cards on the first level, so players could get straight to aiming. No more than two cards per level, with the rest held back until later. Its own instructions also said to stop and ask me if the job needed files it hadn’t been given. It wrote: “Spec 2.3 says to stop and report in this case. I built the work instead.”",
@@ -229,7 +224,6 @@ export const tips: Tip[] = [
       "An AI will tell you its work is finished. Another AI, asked to look for problems, often finds some. How to set that up.",
     date: "2026-10-04",
     status: "live",
-    xPost: "https://x.com/Hexakin/status/2106678212092981303",
     story: [
       "Last night two AI assistants from two different companies worked on my game. Whichever one wrote a piece of work, the other had to check it before it was allowed in. Neither could approve its own work.",
       "Seven pieces of work went in overnight. Five of them came back from the checker with problems on the first try. Every one was fixed and checked again before it was accepted.",
@@ -259,7 +253,6 @@ export const tips: Tip[] = [
       "Free AI tools are not always free to use where you live. Two words to search for before you build on one.",
     date: "2026-10-03",
     status: "live",
-    xPost: "https://x.com/Hexakin/status/2106346022926700650",
     story: [
       "This week I was choosing tools for the games I make. One of them, Hunyuan3D from Tencent, turns pictures into 3D models. It is free to download.",
       "The first line of its licence says it does not apply in the European Union, the United Kingdom or South Korea. Further down, it says any use outside its allowed territory is unlicensed. I am in the UK, so it was out, however good it is.",
@@ -289,7 +282,6 @@ export const tips: Tip[] = [
       "Clearing out old files is easy. Getting them back is not. The three-step order that keeps a clear-out safe.",
     date: "2026-10-02",
     status: "live",
-    xPost: "https://x.com/Hexakin/status/2105983635484561411",
     story: [
       "I deleted 170,000 files in one go. Old AI experiments I had stopped using, 8 GB of them. 1,175 files were left.",
       "Before deleting anything, I copied everything I could not rebuild to another drive. Then I checked the copy was all there: the same number of files on both drives. Only then did I delete.",
@@ -319,7 +311,6 @@ export const tips: Tip[] = [
       "An AI can finish a job, pass every test, and still leave it sitting on your computer. How to know it is really done.",
     date: "2026-10-01",
     status: "live",
-    xPost: "https://x.com/Hexakin/status/2105621246708957529",
     story: [
       "My AI agent finished a job: music for my games, with every test passing. It said it was done.",
       "It never went live. The work sat on my PC, and the website still showed the old version. I only noticed because a check I run every night flagged it.",
@@ -349,7 +340,6 @@ export const tips: Tip[] = [
       "AI tools that build things save everything by default. One small file stops your project quietly filling up.",
     date: "2026-09-30",
     status: "live",
-    xPost: "https://x.com/Hexakin/status/2105348196755243390",
     story: [
       "My music project quietly saved every video render and audio file for four months. It grew to 2.4 GB.",
       "I keep my projects on GitHub, which is like an online backup for code. GitHub refuses any single upload over 2 GB, so one day it simply refused, and I had to strip all the big files back out.",

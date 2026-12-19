@@ -1,4 +1,4 @@
-import { container, Eyebrow } from "@/components/ui";
+import { container } from "@/components/ui";
 import { pageMeta } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
@@ -14,18 +14,19 @@ export default function TermsPage() {
   return (
     <article className={`${container} py-14 lg:py-24`}>
       <div className="max-w-3xl">
-      <Eyebrow>Draft</Eyebrow>
-      <h1 className="mt-4 font-serif text-[2.875rem] leading-[1.04] tracking-[-0.02em] sm:text-6xl">
+      <h1 className="font-serif text-[2.875rem] leading-[1.04] tracking-[-0.02em] sm:text-6xl">
         Terms
       </h1>
-      <p className="mt-5 font-mono text-sm text-ink-soft">Last updated 26 September 2026</p>
+      <p className="mt-5 font-mono text-sm text-ink-soft">Last updated 19 December 2026</p>
       <div className="mt-10 space-y-10 border-t-2 border-ink pt-10 text-lg leading-[1.7] lg:text-xl">
         <section>
           <h2 className={h2}>The site</h2>
           <p className="mt-3">
-            Life with AI publishes free lessons on everyday AI and information
-            about apps in development. Nothing on the site is for sale, and
-            reading it is free.
+            Life with AI publishes free lessons on everyday AI, honest notes on
+            the tools I use, and information about apps in development. Reading
+            the site is free. Some links on the tools page may become affiliate
+            links once active; any affiliate link will be clearly marked, you
+            never pay more, and it never buys a positive review.
           </p>
         </section>
         <section>
