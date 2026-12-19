@@ -40,6 +40,8 @@ export function pageMeta({
     },
     twitter: {
       card: "summary_large_image",
+      site: site.xHandle,
+      creator: site.xHandle,
       title: resolvedTitle,
       description,
       images: [shareImage],
