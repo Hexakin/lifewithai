@@ -55,6 +55,10 @@ export default function PrivacyPage() {
             click. You can also email me to have your address deleted. The
             legal basis is your consent, which you can withdraw at any time.
           </p>
+          <p className="mt-3">
+            The signup form uses Cloudflare Turnstile to block automated bots.
+            It does not set advertising or tracking cookies.
+          </p>
         </section>
         <section>
           <h2 className={h2}>The apps</h2>
