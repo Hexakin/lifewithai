@@ -7,6 +7,7 @@ import { visibleTips } from "@/lib/tips";
 
 const links = [
   { href: "/learn", label: "Free lessons" },
+  { href: "/tools", label: "Tools" },
   // Tips appear in the nav once at least one is live (or on preview builds).
   ...(visibleTips.length ? [{ href: "/tips", label: "Tips" }] : []),
   { href: "/apps", label: "Apps" },

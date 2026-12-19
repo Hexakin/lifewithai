@@ -95,7 +95,8 @@ export default function HomePage() {
           <p className="mt-5 max-w-[37.5rem] text-lg leading-relaxed text-ink-soft sm:text-xl lg:mt-7 lg:text-[1.375rem]">
             Free, plain-English lessons for work, home and money, and simple
             apps I’m building to make everyday jobs easier. Read at your own
-            pace. Nothing to buy.
+            pace — free lessons, honest verdicts on the AI tools I actually use,
+            and zero hype.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:mt-10 lg:gap-4">
             <Link
