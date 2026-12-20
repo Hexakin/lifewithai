@@ -60,10 +60,8 @@ export const apps: App[] = [
     platform: "Browser (phone, tablet and computer)",
     status: "released",
     summary:
-      "Merge 30 tiny living creatures from Quarks to Multiverses, with no timers, no energy bars, and pocket marbles to collect. Built for my daughters — free to play or donate.",
+      "Merge 30 tiny living creatures from Quarks to Multiverses, with no timers, no energy bars, and pocket marbles to collect. Built with AI without writing code — free to play in your browser.",
     href: "https://games.hillmade.uk/games/mergeocalypse/",
     ctaLabel: "Play Mergeocalypse",
-    secondaryHref: "https://hexakin.itch.io/mergeocalypse",
-    secondaryLabel: "On itch.io",
   },
 ];

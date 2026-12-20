@@ -40,7 +40,7 @@ export function AppCard({
         {app.summary}
       </p>
       {app.href ? (
-        <div className="mt-2 flex flex-wrap items-center gap-x-6 gap-y-2">
+        <div className="mt-2 flex flex-wrap items-baseline gap-x-6 gap-y-2">
           <a
             href={app.href}
             className={`text-lg font-bold underline underline-offset-[5px] ${

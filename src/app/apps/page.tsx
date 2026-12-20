@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/metadata";
 export const metadata = pageMeta({
   title: "Apps",
   description:
-    "Simple apps and games for everyday life, built with AI: Aether, voice dictation for Android; Wandwork, to cast spells at your phone; No Live, which blocks live streams on YouTube; and Mergeocalypse, a cozy 30-creature merge game.",
+    "Simple apps and games for everyday life, built with AI: Aether, voice dictation for Android; Wandwork, to cast spells at your phone; No Live, which blocks live streams on YouTube; and Mergeocalypse, a cosy 30-creature merge game.",
   path: "/apps",
 });
 
