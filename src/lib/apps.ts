@@ -10,6 +10,11 @@ export type App = {
   summary: string;
   /** Store or download link, once the app is out. */
   href?: string;
+  /** Optional custom label for the primary link. */
+  ctaLabel?: string;
+  /** Optional secondary link (e.g. itch.io mirror / donate page). */
+  secondaryHref?: string;
+  secondaryLabel?: string;
 };
 
 export const statusLabel: Record<AppStatus, string> = {
@@ -48,5 +53,17 @@ export const apps: App[] = [
     summary:
       "Stops every live stream on YouTube, live TV like BBC News included. Videos, clips and replays still play.",
     href: "https://hillmade.uk/no-live",
+  },
+  {
+    slug: "mergeocalypse",
+    name: "Mergeocalypse",
+    platform: "Browser (phone, tablet and computer)",
+    status: "released",
+    summary:
+      "Merge 30 tiny living creatures from Quarks to Multiverses, with no timers, no energy bars, and pocket marbles to collect. Built for my daughters — free to play or donate.",
+    href: "https://games.hillmade.uk/games/mergeocalypse/",
+    ctaLabel: "Play Mergeocalypse",
+    secondaryHref: "https://hexakin.itch.io/mergeocalypse",
+    secondaryLabel: "On itch.io",
   },
 ];

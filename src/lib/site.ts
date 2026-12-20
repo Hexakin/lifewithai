@@ -14,4 +14,4 @@ export const site = {
     "Free, plain-English lessons on using AI in everyday life, for people in the UK and Europe, and simple apps built to make ordinary jobs easier.",
 } as const;
 
-export const updated = "2026-12-19";
+export const updated = "2026-12-20";

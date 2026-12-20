@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/metadata";
 export const metadata = pageMeta({
   title: "Apps",
   description:
-    "Simple apps for everyday life, built with AI: Aether, voice dictation for Android; Wandwork, to cast spells at your phone; and No Live, which blocks live streams on YouTube in your browser.",
+    "Simple apps and games for everyday life, built with AI: Aether, voice dictation for Android; Wandwork, to cast spells at your phone; No Live, which blocks live streams on YouTube; and Mergeocalypse, a cozy 30-creature merge game.",
   path: "/apps",
 });
 
@@ -30,7 +30,7 @@ export default function AppsPage() {
       </section>
 
       <section
-        className={`${container} grid gap-4 pb-14 md:grid-cols-2 lg:grid-cols-3 lg:gap-6 lg:pb-20`}
+        className={`${container} grid gap-4 pb-14 md:grid-cols-2 lg:gap-6 lg:pb-20`}
       >
         {apps.map((app) => (
           <AppCard key={app.slug} app={app} />

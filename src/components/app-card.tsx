@@ -40,14 +40,28 @@ export function AppCard({
         {app.summary}
       </p>
       {app.href ? (
-        <a
-          href={app.href}
-          className={`mt-2 text-lg font-bold underline underline-offset-[5px] ${
-            navy ? "text-highlight" : "text-tomato-deep"
-          }`}
-        >
-          Get {app.name}
-        </a>
+        <div className="mt-2 flex flex-wrap items-center gap-x-6 gap-y-2">
+          <a
+            href={app.href}
+            className={`text-lg font-bold underline underline-offset-[5px] ${
+              navy ? "text-highlight" : "text-tomato-deep"
+            }`}
+          >
+            {app.ctaLabel ?? `Get ${app.name}`}
+          </a>
+          {app.secondaryHref && app.secondaryLabel ? (
+            <a
+              href={app.secondaryHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`text-base font-medium underline underline-offset-[4px] ${
+                navy ? "text-on-navy-soft hover:text-highlight" : "text-ink-soft hover:text-ink"
+              }`}
+            >
+              {app.secondaryLabel}
+            </a>
+          ) : null}
+        </div>
       ) : null}
     </article>
   );
