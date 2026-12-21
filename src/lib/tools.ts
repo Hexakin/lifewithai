@@ -62,6 +62,15 @@ export const tools: ToolEntry[] = [
     linkType: "affiliate",
   },
   {
+    name: "OpusClip",
+    category: "Audio, Voice & Video",
+    href: "https://opus.pro/?via=jonathanfv",
+    bestFor: "Turning your own longer videos into ready-to-post Shorts quickly, with optional AI visuals and auto-posting.",
+    watchOutFor: "The dashboard has a lot of menus at first, and toggling AI extras bumps the credit cost fast (my 90-second clip cost 15 credits for 3 Shorts). Also keep the API tab closed when screen-sharing — the key shows in plain text.",
+    verdict: "Impressed in real testing: fast, logical cuts, flexible editor controls, MCP/API support, and fair value (around £12.50 / €15 for 150 credits) for time-strapped creators.",
+    linkType: "affiliate",
+  },
+  {
     name: "Suno",
     category: "Audio, Voice & Video",
     href: "https://suno.com",
