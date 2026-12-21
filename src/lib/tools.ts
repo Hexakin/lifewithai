@@ -80,15 +80,6 @@ export const tools: ToolEntry[] = [
     linkType: "direct",
   },
   {
-    name: "DistroKid",
-    category: "Audio, Voice & Video",
-    href: "https://distrokid.com",
-    bestFor: "Getting finished music onto Spotify, Apple Music, and major streaming stores quickly.",
-    watchOutFor: "Track your annual renewal date and optional extras so you only pay for features you actually use.",
-    verdict: "Simple, low-friction distributor once you have music ready to release.",
-    linkType: "direct",
-  },
-  {
     name: "Google Flow",
     category: "Audio, Voice & Video",
     href: "https://labs.google/flow",
