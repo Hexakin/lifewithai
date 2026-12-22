@@ -104,6 +104,11 @@ export default function ToolsPage() {
                     <p className="mt-4 border-t border-rule pt-4 text-base leading-relaxed text-ink">
                       <strong>My verdict:</strong> {tool.verdict}
                     </p>
+                    {tool.deal ? (
+                      <p className="mt-3 rounded-xl border border-line bg-sand px-3.5 py-2.5 text-sm leading-relaxed text-ink">
+                        <strong>Current deal:</strong> {tool.deal}
+                      </p>
+                    ) : null}
                     <div className="mt-auto pt-5">
                       <a
                         href={tool.href}

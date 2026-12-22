@@ -7,6 +7,8 @@ export type ToolEntry = {
   verdict: string;
   /** Flip to "affiliate" only after joining the official programme and swapping in the tracking URL. */
   linkType: "direct" | "affiliate";
+  /** Optional current promo/discount deal paired with the tracking URL. */
+  deal?: string;
 };
 
 export const toolCategories = [
@@ -24,6 +26,7 @@ export const tools: ToolEntry[] = [
     watchOutFor: "Always check exports in Blender — Solid view hides textures and STL files strip them completely.",
     verdict: "One of the quickest ways for a non-artist to block out props and hero objects without starting from a blank cube.",
     linkType: "affiliate",
+    deal: "New-user deal: use code TRIPOSPARK via the link below for 60% off Pro or MAX plans (monthly or annual, valid until 1 March 2027).",
   },
   {
     name: "Meshy",
@@ -33,6 +36,7 @@ export const tools: ToolEntry[] = [
     watchOutFor: "Clean up pivots and scale before dropping models into a real game engine scene.",
     verdict: "Handy companion to Tripo3D — worth testing the same prompt in both to see which mesh reads cleanest.",
     linkType: "affiliate",
+    deal: "New-user deals via the link below: code XMASGIFT70 for 70% off your first month (valid through 31 Dec 2026), or NEWENJOY60 for 60% off your first month (ongoing, monthly Pro/Premium/Ultra).",
   },
   {
     name: "Blender",

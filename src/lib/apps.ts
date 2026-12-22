@@ -64,4 +64,14 @@ export const apps: App[] = [
     href: "https://games.hillmade.uk/games/mergeocalypse/",
     ctaLabel: "Play Mergeocalypse",
   },
+  {
+    slug: "cribbage-ultra",
+    name: "Cribbage Ultra",
+    platform: "Browser (phone, tablet and computer)",
+    status: "released",
+    summary:
+      "A calm, fair, ad-free wooden pub-table cribbage game made for one-handed phone play — with plain-English discard hints, step-by-step scoring highlights, and a post-match coach. Built with AI in one afternoon, works offline, 78 KB.",
+    href: "https://games.hillmade.uk/games/cribbage-ultra/",
+    ctaLabel: "Play Cribbage Ultra",
+  },
 ];
